@@ -1,0 +1,21 @@
+# Terraform state — contains sensitive data, never commit
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Actual tfvars — contains your IP and key name
+terraform.tfvars
+
+# SSH keys
+*.pem
+*.ppk
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

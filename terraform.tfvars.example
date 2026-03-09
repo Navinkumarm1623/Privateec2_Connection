@@ -1,0 +1,17 @@
+# ============================================================
+# terraform.tfvars.example
+# Copy this to terraform.tfvars and fill in your values
+# ============================================================
+
+project_name        = "private-ec2"
+vpc_cidr            = "10.0.0.0/16"
+public_subnet_cidr  = "10.0.1.0/24"
+private_subnet_cidr = "10.0.2.0/24"
+availability_zone   = "us-east-1a"
+instance_type       = "t2.micro"
+
+# Name of your existing AWS Key Pair (without .pem)
+key_pair_name = "my-key"
+
+# Your public IP in CIDR notation — find it at https://checkip.amazonaws.com
+my_ip = "YOUR_PUBLIC_IP/32"
